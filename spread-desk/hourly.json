@@ -1,27 +1,27 @@
 {
  "v": 1,
  "date": "2026-12-01",
- "asof": "2026-12-01T18:35:03Z",
+ "asof": "2026-12-01T19:35:03Z",
  "morning_asof": "2026-12-01T15:05:01Z",
  "expiry": "2027-01-15",
  "funds": {
   "DIA": {
-   "price": 509.67,
+   "price": 509.13,
    "prev_close": 507.43,
-   "day_pct": 0.44,
-   "hour_pct": 0.04
+   "day_pct": 0.34,
+   "hour_pct": -0.11
   },
   "QQQ": {
-   "price": 667.57,
+   "price": 669.28,
    "prev_close": 658.15,
-   "day_pct": 1.43,
-   "hour_pct": 0.08
+   "day_pct": 1.69,
+   "hour_pct": 0.26
   },
   "SPY": {
-   "price": 738.29,
+   "price": 738.8,
    "prev_close": 732.92,
-   "day_pct": 0.73,
-   "hour_pct": 0.01
+   "day_pct": 0.8,
+   "hour_pct": 0.07
   }
  },
  "plays": [
@@ -32,23 +32,23 @@
    "lv": "green",
    "kind": "put_spread",
    "spread_morning": 0.28,
-   "spread_now": 0.25,
+   "spread_now": 0.23,
    "legs_now": [
-    2.83,
-    2.58
+    2.77,
+    2.54
    ],
-   "day_pct": -12.5,
-   "hour_pct": -2.0,
+   "day_pct": -16.07,
+   "hour_pct": -6.0,
    "odds_morning": 90,
-   "odds_prev": 91.0,
-   "odds_now": 91.1,
-   "odds_hour_chg": 0.1,
-   "odds_day_chg": 1.1,
+   "odds_prev": 91.1,
+   "odds_now": 91.3,
+   "odds_hour_chg": 0.2,
+   "odds_day_chg": 1.3,
    "signal": "steady",
-   "signal_text": "Odds holding steady: 90% this morning \u2192 91% now (+0.1 this hour)",
-   "room_pct": 10.6,
-   "fund_day_pct": 0.73,
-   "fund_hour_pct": 0.01
+   "signal_text": "Odds holding steady: 90% this morning \u2192 91% now (+0.2 this hour)",
+   "room_pct": 10.67,
+   "fund_day_pct": 0.8,
+   "fund_hour_pct": 0.07
   },
   {
    "id": "SPY-yellow",
@@ -57,23 +57,23 @@
    "lv": "yellow",
    "kind": "put_spread",
    "spread_morning": 0.57,
-   "spread_now": 0.51,
+   "spread_now": 0.5,
    "legs_now": [
-    5.12,
-    4.61
+    4.99,
+    4.5
    ],
-   "day_pct": -10.53,
-   "hour_pct": -1.92,
+   "day_pct": -13.16,
+   "hour_pct": -2.94,
    "odds_morning": 82,
-   "odds_prev": 83.5,
-   "odds_now": 83.7,
+   "odds_prev": 83.7,
+   "odds_now": 83.9,
    "odds_hour_chg": 0.2,
-   "odds_day_chg": 1.7,
+   "odds_day_chg": 1.9,
    "signal": "steady",
    "signal_text": "Odds holding steady: 82% this morning \u2192 84% now (+0.2 this hour)",
-   "room_pct": 6.54,
-   "fund_day_pct": 0.73,
-   "fund_hour_pct": 0.01
+   "room_pct": 6.61,
+   "fund_day_pct": 0.8,
+   "fund_hour_pct": 0.07
   },
   {
    "id": "SPY-red",
@@ -82,25 +82,25 @@
    "lv": "red",
    "kind": "iron_condor",
    "spread_morning": 1.63,
-   "spread_now": 1.59,
+   "spread_now": 1.6,
    "legs_now": [
-    5.7,
-    5.12,
-    3.8,
-    2.79
+    5.55,
+    4.99,
+    3.87,
+    2.83
    ],
-   "day_pct": -2.45,
-   "hour_pct": -1.85,
+   "day_pct": -1.84,
+   "hour_pct": 0.63,
    "odds_morning": 60,
-   "odds_prev": 60.5,
+   "odds_prev": 60.9,
    "odds_now": 60.9,
-   "odds_hour_chg": 0.4,
+   "odds_hour_chg": 0.0,
    "odds_day_chg": 0.9,
    "signal": "steady",
-   "signal_text": "Odds holding steady: 60% this morning \u2192 61% now (+0.4 this hour)",
-   "room_pct": 4.3,
-   "fund_day_pct": 0.73,
-   "fund_hour_pct": 0.01
+   "signal_text": "Odds holding steady: 60% this morning \u2192 61% now (+0.0 this hour)",
+   "room_pct": 4.22,
+   "fund_day_pct": 0.8,
+   "fund_hour_pct": 0.07
   },
   {
    "id": "QQQ-green",
@@ -109,23 +109,23 @@
    "lv": "green",
    "kind": "put_spread",
    "spread_morning": 0.34,
-   "spread_now": 0.29,
+   "spread_now": 0.28,
    "legs_now": [
-    3.33,
-    3.04
+    3.25,
+    2.96
    ],
-   "day_pct": -13.24,
-   "hour_pct": -1.67,
+   "day_pct": -17.65,
+   "hour_pct": -3.45,
    "odds_morning": 90,
-   "odds_prev": 91.1,
-   "odds_now": 91.3,
+   "odds_prev": 91.3,
+   "odds_now": 91.5,
    "odds_hour_chg": 0.2,
-   "odds_day_chg": 1.3,
+   "odds_day_chg": 1.5,
    "signal": "steady",
-   "signal_text": "Odds holding steady: 90% this morning \u2192 91% now (+0.2 this hour)",
-   "room_pct": 13.87,
-   "fund_day_pct": 1.43,
-   "fund_hour_pct": 0.08
+   "signal_text": "Odds holding steady: 90% this morning \u2192 92% now (+0.2 this hour)",
+   "room_pct": 14.09,
+   "fund_day_pct": 1.69,
+   "fund_hour_pct": 0.26
   },
   {
    "id": "QQQ-yellow",
@@ -134,23 +134,23 @@
    "lv": "yellow",
    "kind": "put_spread",
    "spread_morning": 0.63,
-   "spread_now": 0.55,
+   "spread_now": 0.52,
    "legs_now": [
-    5.9,
-    5.35
+    5.72,
+    5.2
    ],
-   "day_pct": -11.9,
-   "hour_pct": -2.63,
+   "day_pct": -16.67,
+   "hour_pct": -4.55,
    "odds_morning": 83,
-   "odds_prev": 84.5,
-   "odds_now": 84.8,
-   "odds_hour_chg": 0.3,
-   "odds_day_chg": 1.8,
+   "odds_prev": 84.8,
+   "odds_now": 85.2,
+   "odds_hour_chg": 0.4,
+   "odds_day_chg": 2.2,
    "signal": "steady",
-   "signal_text": "Odds holding steady: 83% this morning \u2192 85% now (+0.3 this hour)",
-   "room_pct": 9.37,
-   "fund_day_pct": 1.43,
-   "fund_hour_pct": 0.08
+   "signal_text": "Odds holding steady: 83% this morning \u2192 85% now (+0.4 this hour)",
+   "room_pct": 9.6,
+   "fund_day_pct": 1.69,
+   "fund_hour_pct": 0.26
   },
   {
    "id": "QQQ-red",
@@ -159,25 +159,25 @@
    "lv": "red",
    "kind": "iron_condor",
    "spread_morning": 1.75,
-   "spread_now": 1.77,
+   "spread_now": 1.81,
    "legs_now": [
-    7.2,
-    6.52,
-    5.92,
-    4.83
+    6.98,
+    6.33,
+    6.32,
+    5.16
    ],
-   "day_pct": 1.14,
-   "hour_pct": -1.12,
+   "day_pct": 3.71,
+   "hour_pct": 2.54,
    "odds_morning": 59,
-   "odds_prev": 59.1,
-   "odds_now": 59.2,
-   "odds_hour_chg": 0.1,
-   "odds_day_chg": 0.2,
+   "odds_prev": 59.2,
+   "odds_now": 58.7,
+   "odds_hour_chg": -0.5,
+   "odds_day_chg": -0.3,
    "signal": "steady",
-   "signal_text": "Odds holding steady: 59% this morning \u2192 59% now (+0.1 this hour)",
-   "room_pct": 6.36,
-   "fund_day_pct": 1.43,
-   "fund_hour_pct": 0.08
+   "signal_text": "Odds holding steady: 59% this morning \u2192 59% now (-0.5 this hour)",
+   "room_pct": 6.08,
+   "fund_day_pct": 1.69,
+   "fund_hour_pct": 0.26
   },
   {
    "id": "DIA-green",
@@ -188,21 +188,21 @@
    "spread_morning": 0.26,
    "spread_now": 0.23,
    "legs_now": [
-    1.62,
-    1.4
+    1.58,
+    1.35
    ],
    "day_pct": -13.46,
-   "hour_pct": -10.0,
+   "hour_pct": -2.17,
    "odds_morning": 90,
-   "odds_prev": 90.8,
-   "odds_now": 91.0,
-   "odds_hour_chg": 0.2,
-   "odds_day_chg": 1.0,
+   "odds_prev": 91.0,
+   "odds_now": 91.1,
+   "odds_hour_chg": 0.1,
+   "odds_day_chg": 1.1,
    "signal": "steady",
-   "signal_text": "Odds holding steady: 90% this morning \u2192 91% now (+0.2 this hour)",
-   "room_pct": 8.76,
-   "fund_day_pct": 0.44,
-   "fund_hour_pct": 0.04
+   "signal_text": "Odds holding steady: 90% this morning \u2192 91% now (+0.1 this hour)",
+   "room_pct": 8.67,
+   "fund_day_pct": 0.34,
+   "fund_hour_pct": -0.11
   },
   {
    "id": "DIA-yellow",
@@ -211,23 +211,23 @@
    "lv": "yellow",
    "kind": "put_spread",
    "spread_morning": 0.59,
-   "spread_now": 0.5,
+   "spread_now": 0.54,
    "legs_now": [
     2.75,
-    2.26
+    2.21
    ],
-   "day_pct": -16.1,
-   "hour_pct": 5.32,
+   "day_pct": -8.47,
+   "hour_pct": 8.0,
    "odds_morning": 83,
-   "odds_prev": 84.2,
-   "odds_now": 84.7,
-   "odds_hour_chg": 0.5,
-   "odds_day_chg": 1.7,
+   "odds_prev": 84.7,
+   "odds_now": 84.5,
+   "odds_hour_chg": -0.2,
+   "odds_day_chg": 1.5,
    "signal": "steady",
-   "signal_text": "Odds holding steady: 83% this morning \u2192 85% now (+0.5 this hour)",
-   "room_pct": 5.82,
-   "fund_day_pct": 0.44,
-   "fund_hour_pct": 0.04
+   "signal_text": "Odds holding steady: 83% this morning \u2192 84% now (-0.2 this hour)",
+   "room_pct": 5.72,
+   "fund_day_pct": 0.34,
+   "fund_hour_pct": -0.11
   },
   {
    "id": "DIA-red",
@@ -236,25 +236,25 @@
    "lv": "red",
    "kind": "iron_condor",
    "spread_morning": 1.61,
-   "spread_now": 1.71,
+   "spread_now": 1.59,
    "legs_now": [
-    3.42,
+    3.4,
     2.75,
-    2.92,
-    1.88
+    2.83,
+    1.9
    ],
-   "day_pct": 6.52,
-   "hour_pct": -0.87,
+   "day_pct": -1.55,
+   "hour_pct": -7.31,
    "odds_morning": 58,
-   "odds_prev": 58.2,
-   "odds_now": 58.5,
-   "odds_hour_chg": 0.3,
-   "odds_day_chg": 0.5,
+   "odds_prev": 58.5,
+   "odds_now": 59.0,
+   "odds_hour_chg": 0.5,
+   "odds_day_chg": 1.0,
    "signal": "steady",
-   "signal_text": "Odds holding steady: 58% this morning \u2192 58% now (+0.3 this hour)",
-   "room_pct": 3.99,
-   "fund_day_pct": 0.44,
-   "fund_hour_pct": 0.04
+   "signal_text": "Odds holding steady: 58% this morning \u2192 59% now (+0.5 this hour)",
+   "room_pct": 4.1,
+   "fund_day_pct": 0.34,
+   "fund_hour_pct": -0.11
   },
   {
    "id": "WK-2026-11-20-calldebit",
@@ -277,9 +277,9 @@
    "odds_day_chg": null,
    "signal": "steady",
    "signal_text": "No live quote this hour",
-   "room_pct": 5.73,
-   "fund_day_pct": 0.73,
-   "fund_hour_pct": 0.01
+   "room_pct": 5.79,
+   "fund_day_pct": 0.8,
+   "fund_hour_pct": 0.07
   }
  ],
  "weekly": {
@@ -420,6 +420,38 @@
     "DIA": 509.67,
     "QQQ": 667.57,
     "SPY": 738.29
+   }
+  },
+  {
+   "asof": "2026-12-01T19:35:03Z",
+   "odds": {
+    "SPY-green": 91.3,
+    "SPY-yellow": 83.9,
+    "SPY-red": 60.9,
+    "QQQ-green": 91.5,
+    "QQQ-yellow": 85.2,
+    "QQQ-red": 58.7,
+    "DIA-green": 91.1,
+    "DIA-yellow": 84.5,
+    "DIA-red": 59.0,
+    "WK-2026-11-20-calldebit": null
+   },
+   "spread": {
+    "SPY-green": 0.23,
+    "SPY-yellow": 0.5,
+    "SPY-red": 1.6,
+    "QQQ-green": 0.28,
+    "QQQ-yellow": 0.52,
+    "QQQ-red": 1.81,
+    "DIA-green": 0.23,
+    "DIA-yellow": 0.54,
+    "DIA-red": 1.59,
+    "WK-2026-11-20-calldebit": null
+   },
+   "funds": {
+    "DIA": 509.13,
+    "QQQ": 669.28,
+    "SPY": 738.8
    }
   }
  ],
