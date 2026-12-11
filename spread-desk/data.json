@@ -1,11 +1,11 @@
 {
- "date": "2026-12-10",
- "asof": "2026-12-10T15:05:03Z",
+ "date": "2026-12-11",
+ "asof": "2026-12-11T15:05:01Z",
  "expiry": "2027-01-15",
  "prices": {
-  "SPY": 718.34,
-  "QQQ": 650.57,
-  "DIA": 499.26
+  "SPY": 703.43,
+  "QQQ": 634.46,
+  "DIA": 491.62
  },
  "trades": [
   {
@@ -13,34 +13,34 @@
    "tk": "SPY",
    "lv": "green",
    "kind": "put_spread",
-   "price": 718.34,
-   "collect": 28,
-   "risk": 472,
+   "price": 703.43,
+   "collect": 32,
+   "risk": 468,
    "odds": 90,
    "rank": 0,
-   "limit": 0.28,
+   "limit": 0.32,
    "debit": false,
    "legs": [
     {
      "side": "sell",
      "type": "put",
-     "strike": 645.0,
-     "px": 2.96
+     "strike": 625.0,
+     "px": 3.65
     },
     {
      "side": "buy",
      "type": "put",
-     "strike": 640.0,
-     "px": 2.69
+     "strike": 620.0,
+     "px": 3.33
     }
    ],
-   "sp": 645.0,
-   "lp": 640.0,
+   "sp": 625.0,
+   "lp": 620.0,
    "sc": null,
    "lc": null,
-   "lo": 645.0,
+   "lo": 625.0,
    "hi": null,
-   "roomDown": 10.2,
+   "roomDown": 11.1,
    "roomUp": null
   },
   {
@@ -48,34 +48,34 @@
    "tk": "SPY",
    "lv": "yellow",
    "kind": "put_spread",
-   "price": 718.34,
-   "collect": 52,
-   "risk": 448,
-   "odds": 84,
+   "price": 703.43,
+   "collect": 56,
+   "risk": 444,
+   "odds": 83,
    "rank": 2,
-   "limit": 0.52,
+   "limit": 0.56,
    "debit": false,
    "legs": [
     {
      "side": "sell",
      "type": "put",
-     "strike": 670.0,
-     "px": 5.01
+     "strike": 650.0,
+     "px": 5.93
     },
     {
      "side": "buy",
      "type": "put",
-     "strike": 665.0,
-     "px": 4.49
+     "strike": 645.0,
+     "px": 5.37
     }
    ],
-   "sp": 670.0,
-   "lp": 665.0,
+   "sp": 650.0,
+   "lp": 645.0,
    "sc": null,
    "lc": null,
-   "lo": 670.0,
+   "lo": 650.0,
    "hi": null,
-   "roomDown": 6.7,
+   "roomDown": 7.6,
    "roomUp": null
   },
   {
@@ -83,81 +83,81 @@
    "tk": "SPY",
    "lv": "red",
    "kind": "iron_condor",
-   "price": 718.34,
-   "collect": 166,
-   "risk": 334,
-   "odds": 60,
+   "price": 703.43,
+   "collect": 171,
+   "risk": 329,
+   "odds": 61,
    "rank": 0,
-   "limit": 1.66,
+   "limit": 1.71,
    "debit": false,
    "legs": [
     {
      "side": "sell",
      "type": "put",
-     "strike": 680.0,
-     "px": 6.29
+     "strike": 660.0,
+     "px": 7.28
     },
     {
      "side": "buy",
      "type": "put",
-     "strike": 675.0,
-     "px": 5.62
+     "strike": 655.0,
+     "px": 6.57
     },
     {
      "side": "sell",
      "type": "call",
-     "strike": 750.0,
-     "px": 3.26
+     "strike": 740.0,
+     "px": 3.44
     },
     {
      "side": "buy",
      "type": "call",
-     "strike": 755.0,
-     "px": 2.27
+     "strike": 745.0,
+     "px": 2.44
     }
    ],
-   "sp": 680.0,
-   "lp": 675.0,
-   "sc": 750.0,
-   "lc": 755.0,
-   "lo": 680.0,
-   "hi": 750.0,
-   "roomDown": 5.3,
-   "roomUp": 4.4
+   "sp": 660.0,
+   "lp": 655.0,
+   "sc": 740.0,
+   "lc": 745.0,
+   "lo": 660.0,
+   "hi": 740.0,
+   "roomDown": 6.2,
+   "roomUp": 5.2
   },
   {
    "id": "QQQ-green",
    "tk": "QQQ",
    "lv": "green",
    "kind": "put_spread",
-   "price": 650.57,
-   "collect": 35,
-   "risk": 465,
+   "price": 634.46,
+   "collect": 38,
+   "risk": 462,
    "odds": 90,
    "rank": 3,
-   "limit": 0.35,
+   "limit": 0.38,
    "debit": false,
    "legs": [
     {
      "side": "sell",
      "type": "put",
-     "strike": 565.0,
-     "px": 3.69
+     "strike": 545.0,
+     "px": 3.94
     },
     {
      "side": "buy",
      "type": "put",
-     "strike": 560.0,
-     "px": 3.35
+     "strike": 540.0,
+     "px": 3.56
     }
    ],
-   "sp": 565.0,
-   "lp": 560.0,
+   "sp": 545.0,
+   "lp": 540.0,
    "sc": null,
    "lc": null,
-   "lo": 565.0,
+   "lo": 545.0,
    "hi": null,
-   "roomDown": 13.2,
+   "roomDown": 14.1,
    "roomUp": null
   },
   {
@@ -165,34 +165,34 @@
    "tk": "QQQ",
    "lv": "yellow",
    "kind": "put_spread",
-   "price": 650.57,
-   "collect": 65,
-   "risk": 435,
+   "price": 634.46,
+   "collect": 68,
+   "risk": 432,
    "odds": 83,
    "rank": 1,
-   "limit": 0.65,
+   "limit": 0.68,
    "debit": false,
    "legs": [
     {
      "side": "sell",
      "type": "put",
-     "strike": 595.0,
-     "px": 6.75
+     "strike": 575.0,
+     "px": 7.16
     },
     {
      "side": "buy",
      "type": "put",
-     "strike": 590.0,
-     "px": 6.09
+     "strike": 570.0,
+     "px": 6.48
     }
    ],
-   "sp": 595.0,
-   "lp": 590.0,
+   "sp": 575.0,
+   "lp": 570.0,
    "sc": null,
    "lc": null,
-   "lo": 595.0,
+   "lo": 575.0,
    "hi": null,
-   "roomDown": 8.5,
+   "roomDown": 9.4,
    "roomUp": null
   },
   {
@@ -200,72 +200,107 @@
    "tk": "QQQ",
    "lv": "red",
    "kind": "iron_condor",
-   "price": 650.57,
-   "collect": 172,
-   "risk": 328,
-   "odds": 62,
+   "price": 634.46,
+   "collect": 194,
+   "risk": 306,
+   "odds": 59,
    "rank": 0,
-   "limit": 1.72,
+   "limit": 1.94,
    "debit": false,
    "legs": [
     {
      "side": "sell",
      "type": "put",
-     "strike": 600.0,
-     "px": 7.46
+     "strike": 585.0,
+     "px": 8.76
     },
     {
      "side": "buy",
      "type": "put",
-     "strike": 595.0,
-     "px": 6.75
+     "strike": 580.0,
+     "px": 7.92
     },
     {
      "side": "sell",
      "type": "call",
-     "strike": 695.0,
-     "px": 4.67
+     "strike": 680.0,
+     "px": 5.33
     },
     {
      "side": "buy",
      "type": "call",
-     "strike": 700.0,
-     "px": 3.67
+     "strike": 685.0,
+     "px": 4.22
     }
    ],
-   "sp": 600.0,
-   "lp": 595.0,
-   "sc": 695.0,
-   "lc": 700.0,
-   "lo": 600.0,
-   "hi": 695.0,
+   "sp": 585.0,
+   "lp": 580.0,
+   "sc": 680.0,
+   "lc": 685.0,
+   "lo": 585.0,
+   "hi": 680.0,
    "roomDown": 7.8,
-   "roomUp": 6.8
+   "roomUp": 7.2
   },
   {
    "id": "DIA-green",
    "tk": "DIA",
    "lv": "green",
    "kind": "put_spread",
-   "price": 499.26,
-   "collect": 25,
-   "risk": 475,
+   "price": 491.62,
+   "collect": 29,
+   "risk": 471,
    "odds": 90,
    "rank": 0,
-   "limit": 0.25,
+   "limit": 0.29,
+   "debit": false,
+   "legs": [
+    {
+     "side": "sell",
+     "type": "put",
+     "strike": 445.0,
+     "px": 1.89
+    },
+    {
+     "side": "buy",
+     "type": "put",
+     "strike": 440.0,
+     "px": 1.6
+    }
+   ],
+   "sp": 445.0,
+   "lp": 440.0,
+   "sc": null,
+   "lc": null,
+   "lo": 445.0,
+   "hi": null,
+   "roomDown": 9.5,
+   "roomUp": null
+  },
+  {
+   "id": "DIA-yellow",
+   "tk": "DIA",
+   "lv": "yellow",
+   "kind": "put_spread",
+   "price": 491.62,
+   "collect": 80,
+   "risk": 420,
+   "odds": 84,
+   "rank": 0,
+   "limit": 0.8,
    "debit": false,
    "legs": [
     {
      "side": "sell",
      "type": "put",
      "strike": 460.0,
-     "px": 1.81
+     "px": 3.38
     },
     {
      "side": "buy",
      "type": "put",
      "strike": 455.0,
-     "px": 1.56
+     "px": 2.58
     }
    ],
    "sp": 460.0,
@@ -274,42 +309,7 @@
    "lc": null,
    "lo": 460.0,
    "hi": null,
-   "roomDown": 7.9,
-   "roomUp": null
-  },
-  {
-   "id": "DIA-yellow",
-   "tk": "DIA",
-   "lv": "yellow",
-   "kind": "put_spread",
-   "price": 499.26,
-   "collect": 55,
-   "risk": 445,
-   "odds": 82,
-   "rank": 0,
-   "limit": 0.55,
-   "debit": false,
-   "legs": [
-    {
-     "side": "sell",
-     "type": "put",
-     "strike": 475.0,
-     "px": 3.12
-    },
-    {
-     "side": "buy",
-     "type": "put",
-     "strike": 470.0,
-     "px": 2.57
-    }
-   ],
-   "sp": 475.0,
-   "lp": 470.0,
-   "sc": null,
-   "lc": null,
-   "lo": 475.0,
-   "hi": null,
-   "roomDown": 4.9,
+   "roomDown": 6.4,
    "roomUp": null
   },
   {
@@ -317,47 +317,47 @@
    "tk": "DIA",
    "lv": "red",
    "kind": "iron_condor",
-   "price": 499.26,
-   "collect": 144,
-   "risk": 356,
+   "price": 491.62,
+   "collect": 150,
+   "risk": 350,
    "odds": 62,
    "rank": 0,
-   "limit": 1.44,
+   "limit": 1.5,
    "debit": false,
    "legs": [
     {
      "side": "sell",
      "type": "put",
-     "strike": 475.0,
-     "px": 3.12
+     "strike": 465.0,
+     "px": 4.03
     },
     {
      "side": "buy",
      "type": "put",
-     "strike": 470.0,
-     "px": 2.57
+     "strike": 460.0,
+     "px": 3.38
     },
     {
      "side": "sell",
      "type": "call",
-     "strike": 520.0,
-     "px": 2.27
+     "strike": 515.0,
+     "px": 2.1
     },
     {
      "side": "buy",
      "type": "call",
-     "strike": 525.0,
-     "px": 1.38
+     "strike": 520.0,
+     "px": 1.25
     }
    ],
-   "sp": 475.0,
-   "lp": 470.0,
-   "sc": 520.0,
-   "lc": 525.0,
-   "lo": 475.0,
-   "hi": 520.0,
-   "roomDown": 4.9,
-   "roomUp": 4.2
+   "sp": 465.0,
+   "lp": 460.0,
+   "sc": 515.0,
+   "lc": 520.0,
+   "lo": 465.0,
+   "hi": 515.0,
+   "roomDown": 5.4,
+   "roomUp": 4.8
   }
  ],
  "weekly": {
@@ -396,49 +396,49 @@
  },
  "room_avg": {
   "SPY-green": {
-   "n": 16,
+   "n": 17,
    "since": "2026-11-17",
-   "down": 11.8
+   "down": 11.7
   },
   "SPY-yellow": {
-   "n": 16,
+   "n": 17,
    "since": "2026-11-17",
    "down": 7.5
   },
   "SPY-red": {
-   "n": 16,
+   "n": 17,
    "since": "2026-11-17",
    "down": 6.4,
    "up": 5.1
   },
   "QQQ-green": {
-   "n": 16,
+   "n": 17,
    "since": "2026-11-17",
-   "down": 14.9
+   "down": 14.8
   },
   "QQQ-yellow": {
-   "n": 16,
+   "n": 17,
    "since": "2026-11-17",
-   "down": 10.1
+   "down": 10.0
   },
   "QQQ-red": {
-   "n": 16,
+   "n": 17,
    "since": "2026-11-17",
    "down": 8.5,
-   "up": 7.8
+   "up": 7.7
   },
   "DIA-green": {
-   "n": 16,
+   "n": 17,
    "since": "2026-11-17",
-   "down": 9.5
+   "down": 9.4
   },
   "DIA-yellow": {
-   "n": 16,
+   "n": 17,
    "since": "2026-11-17",
-   "down": 6.3
+   "down": 6.2
   },
   "DIA-red": {
-   "n": 16,
+   "n": 17,
    "since": "2026-11-17",
    "down": 5.2,
    "up": 4.8
